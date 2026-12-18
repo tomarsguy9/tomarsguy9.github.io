@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tradinghero网页版_在线交易策略分析_交易软件网页入口</title>
+<meta name="description" content="tradinghero网页版品牌官网，提供在线交易策略分析、交易软件网页入口与模拟交易工具，无需下载即可查看行情、管理策略与复盘交易。">
+<meta name="keywords" content="tradinghero网页版,在线交易策略分析,交易软件网页入口,模拟交易工具">
+<link rel="canonical" href="https://www.tradinghero.example/">
+<meta property="og:title" content="tradinghero网页版_在线交易策略分析_交易软件网页入口">
+<meta property="og:description" content="tradinghero网页版，浏览器直接开用的在线交易策略分析平台，行情跟踪、策略回测、模拟交易与复盘工具一站集成。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "tradinghero网页版",
+  "url": "https://www.tradinghero.example/",
+  "description": "tradinghero网页版是在线交易策略分析与模拟交易平台，浏览器即可使用。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "sameAs": ["https://www.tradinghero.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "tradinghero网页版",
+  "url": "https://www.tradinghero.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tradinghero.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0b5f8a;
+  --brand-dark:#083f5d;
+  --brand-light:#e6f3fa;
+  --accent:#1fa9a3;
+  --accent-soft:#d9f4f2;
+  --ink:#132029;
+  --ink-2:#3c4e59;
+  --line:#d7e3ea;
+  --bg:#f6fafc;
+  --white:#ffffff;
+  --warn:#c96a1b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,95,138,.10);
+  --shadow-sm:0 4px 14px rgba(11,95,138,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+ul{list-style:none;padding:0;margin:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+.eyebrow{
+  display:inline-block;
+  font-size:.8rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--accent);
+  font-weight:700;
+  margin-bottom:.6em;
+}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:4.4rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.4px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));display:inline-block;}
+.nav-toggle{
+  margin-left:auto;
+  display:none;
+  border:1px solid var(--line);
+  background:var(--white);
+  color:var(--ink);
+  width:2.6rem;height:2.6rem;border-radius:10px;
+  cursor:pointer;font-size:1.2rem;line-height:1;
+  transition:background .2s,border-color .2s;
+}
+.nav-toggle:hover{background:var(--brand-light);border-color:var(--brand);}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:8px;
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a.current{color:var(--brand);background:var(--brand-light);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  background:linear-gradient(140deg,#083f5d 0%,#0b5f8a 48%,#12867f 100%);
+  color:#fff;
+  overflow:hidden;
+  padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;
+  width:52vw;height:52vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle at 30% 30%,rgba(31,169,163,.55),rgba(31,169,163,0) 68%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#dceef7;max-width:34em;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.badge{
+  font-size:.82rem;padding:.32rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#eaf7ff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:10px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s,border-color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 20px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);color:var(--brand-dark);box-shadow:0 12px 26px rgba(0,0,0,.24);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;}
+.hero-shot{
+  border-radius:18px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.22);
+  background:#0a3247;
+}
+.hero-shot img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;position:relative;z-index:1;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.6rem);color:#fff;line-height:1.2;}
+.stat span{font-size:.82rem;color:#cfe7f3;}
+
+/* ===== Sections ===== */
+section.block{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head p{color:var(--ink-2);}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.4rem;
+  box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dcec;}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:10px;
+  display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand-dark);
+  font-size:1.25rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem;}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{
+  position:relative;background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem 1.2rem 1.2rem;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-.85rem;left:1.2rem;
+  background:var(--brand);color:#fff;font-size:.8rem;font-weight:800;
+  padding:.15rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.step h3{font-size:1.05rem;margin-bottom:.35rem;}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* Filter + cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;flex:1 1 260px;min-width:220px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(11,95,138,.12);}
+.search-box input{
+  border:none;outline:none;background:transparent;flex:1;font-size:.95rem;
+  font-family:inherit;color:var(--ink);
+}
+.search-box input::placeholder{color:#8ba0ac;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;}
+
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.fcard{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.fcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dcec;}
+.fcard .tagline{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;}
+.fcard h3{font-size:1.05rem;margin:0;}
+.fcard p{margin:0;font-size:.92rem;color:var(--ink-2);flex:1;}
+.fcard .foot{display:flex;align-items:center;gap:.6rem;margin-top:.2rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.fav-btn{
+  margin-left:auto;border:1px solid var(--line);background:var(--white);
+  color:var(--ink-2);border-radius:999px;padding:.3rem .75rem;font-size:.82rem;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--brand-dark);}
+.fav-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--brand-dark);}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);}
+
+/* Media / about */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center;}
+.split figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.checklist li{
+  display:flex;gap:.6rem;align-items:flex-start;margin-bottom:.65rem;
+  color:var(--ink-2);font-size:.96rem;
+}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;color:var(--accent);font-weight:800;
+  background:var(--accent-soft);border-radius:50%;width:1.3rem;height:1.3rem;
+  display:inline-grid;place-items:center;font-size:.78rem;margin-top:.15rem;
+}
+
+/* News / timeline */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.news{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s;}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news figure{margin:0;}
+.news img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.news .body{padding:1.1rem;}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.news h3{font-size:1.02rem;margin:.35rem 0 .45rem;}
+.news p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.2rem;box-shadow:var(--shadow-sm);
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#b0d7ea;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;flex:0 0 auto;
+  transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg);}
+details p{margin:.8rem 0 0;color:var(--ink-2);font-size:.95rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(130deg,#083f5d,#0b5f8a 60%,#12867f);
+  color:#fff;border-radius:18px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4rem;}
+.cta p{color:#d6ecf6;margin-bottom:1.2rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.quote-box{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:14px;padding:1.1rem;
+}
+.quote-box label{display:block;font-size:.82rem;color:#cfe7f3;margin-bottom:.3rem;font-weight:600;}
+.quote-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.7rem;}
+.quote-row select,.quote-row input{
+  font-family:inherit;font-size:.9rem;padding:.5rem .7rem;border-radius:8px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.92);color:var(--ink);
+  flex:1 1 110px;min-width:100px;
+}
+.quote-out{
+  background:rgba(0,0,0,.18);border-radius:10px;padding:.75rem .9rem;
+  font-size:.9rem;color:#eaf7ff;min-height:3.2rem;
+}
+.quote-out b{color:#8fe3dd;}
+
+/* Footer */
+.site-footer{background:#0a2c3d;color:#c9dde8;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer a{color:#bcd6e3;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.footer-brand p{font-size:.9rem;color:#a8c4d2;max-width:26em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb0c0;
+}
+.copy-link{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#dceef7;
+  border-radius:8px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.copy-link:hover{background:rgba(255,255,255,.2);}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--brand-dark);
+  box-shadow:var(--shadow);cursor:pointer;font-size:1.1rem;font-weight:700;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--brand-light);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#132029;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+  z-index:90;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,40,56,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.open{display:flex;}
+.modal{
+  background:var(--white);border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.4rem;}
+.modal p{color:var(--ink-2);font-size:.95rem;}
+.modal .close{
+  float:right;border:none;background:var(--brand-light);color:var(--brand-dark);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700;
+}
+.modal .close:hover{background:#cbe6f3;}
+.modal .field{margin-bottom:.8rem;}
+.modal label{display:block;font-size:.85rem;font-weight:600;color:var(--ink-2);margin-bottom:.25rem;}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.92rem;padding:.55rem .7rem;
+  border:1px solid var(--line);border-radius:8px;color:var(--ink);background:var(--bg);
+}
+.modal textarea{min-height:90px;resize:vertical;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-shot{order:-1;}
+  .grid-3,.feature-list,.news-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(11,95,138,.12);
+    display:none;margin-left:0;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .grid-3,.grid-2,.feature-list,.news-grid,.steps{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .stat{display:flex;align-items:baseline;gap:.7rem;}
+  .stat b{margin:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-actions .btn{width:100%;}
+  #toTop{right:.7rem;bottom:.8rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="tradinghero网页版 首页"><span class="dot" aria-hidden="true"></span>tradinghero网页版</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#features" class="current">核心能力</a></li>
+        <li><a href="#flow">使用流程</a></li>
+        <li><a href="#tools">工具中心</a></li>
+        <li><a href="#insight">策略洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">立即体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Browser Based Trading Studio</span>
+          <h1>tradinghero网页版：打开浏览器即可使用的在线交易策略分析平台</h1>
+          <p class="lead">tradinghero网页版把行情跟踪、策略回测、条件单提醒与模拟交易整合在同一个网页工作台里。无需下载客户端，登录后就能查看多市场报价、搭建策略逻辑、记录每笔交易，并在收盘后完成完整的复盘流程，让交易决策更有依据。</p>
+          <div class="hero-badges">
+            <span class="badge">免安装即用</span>
+            <span class="badge">跨设备同步</span>
+            <span class="badge">模拟交易工具</span>
+            <span class="badge">策略回测引擎</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tools">进入工具中心</a>
+            <a class="btn btn-ghost" href="#join">预约一对一演示</a>
+          </div>
+        </div>
+        <div class="hero-shot">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80" alt="tradinghero网页版工作台界面展示多市场行情走势与策略回测图表" width="800" height="500" loading="eager">
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>12 类</b><span>覆盖股票、指数、外汇与商品的行情视图</span></div>
+        <div class="stat"><b>0.8 秒</b><span>策略回测平均响应时间，支持参数批量对比</span></div>
+        <div class="stat"><b>3.6 万+</b><span>已有用户通过 tradinghero网页版记录交易日志</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Core Capabilities</span>
+        <h2>为什么越来越多人选择 tradinghero网页版</h2>
+        <p>交易软件网页入口的便利性只是起点。tradinghero网页版真正想解决的是策略执行与复盘之间的断层：从看到一个信号，到验证它、记录它、评估它，全程都在同一套界面中完成，避免在多个工具之间来回切换导致的信息丢失。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◧</div>
+          <h3>多市场行情工作区</h3>
+          <p>在 tradinghero网页版中可同时打开指数、个股、外汇与商品四类行情面板，支持自定义网格布局与联动十字光标，重要价位可一键加入自选分组，行情变化实时推送到浏览器通知。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>可视化策略搭建</h3>
+          <p>不写代码也能搭建均线交叉、通道突破、量价背离等常见策略。条件以积木方式拼接，参数改动即时重算，回测结果以曲线、胜率、最大回撤三项核心指标并列呈现，便于快速取舍。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>模拟交易与日志</h3>
+          <p>模拟交易工具提供与实盘一致的委托流程，支持分批建仓、移动止损与仓位上限设置。每笔成交自动写入交易日志，附带当时的策略截图与情绪标签，方便日后回溯决策链条。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>条件提醒不遗漏</h3>
+          <p>为自选标的设置价格、涨跌幅、成交量或技术指标触发条件，满足即通过网页通知与邮件同时提醒。tradinghero网页版允许提醒叠加组合条件，避免无效信号对注意力的干扰。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>收盘复盘报告</h3>
+          <p>每个交易日结束后自动生成复盘报告，汇总当日操作、盈亏分布、执行偏差与策略表现。报告可导出为图片或表格，便于在团队内部进行策略讨论与经验沉淀。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⬡</div>
+          <h3>跨端无缝衔接</h3>
+          <p>在电脑上搭建好的策略、分组与提醒规则会同步至平板与手机浏览器，配置无需重复录入。tradinghero网页版采用轻量前端架构，弱网环境下也能保持基础行情与委托功能可用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section class="block alt" id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2>四步走完从想法到验证的完整流程</h2>
+        <p>策略分析最怕思路零散。tradinghero网页版把使用过程拆成四个清晰阶段，每一步都有对应的界面与记录，新用户通常十分钟内就能完成第一次策略回测。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>注册并建立自选</h3>
+          <p>使用邮箱注册后进入工作台，按板块或主题建立自选分组。tradinghero网页版内置常见指数与行业模板，可直接套用后再精简。</p>
+        </article>
+        <article class="step">
+          <h3>搭建策略逻辑</h3>
+          <p>在策略编辑器中组合入场、出场与风控条件，设定测试区间与手续费假设。系统会提示条件之间的冲突，减少逻辑漏洞。</p>
+        </article>
+        <article class="step">
+          <h3>回测与参数对比</h3>
+          <p>一次提交多个参数组合，横向比较年化收益、胜率与最大回撤。可锁定最优参数，也可查看逐笔成交明细判断稳定性。</p>
+        </article>
+        <article class="step">
+          <h3>模拟执行并复盘</h3>
+          <p>将验证后的策略切换为模拟交易工具运行，积累样本。收盘后依据复盘报告调整仓位规则，形成可重复执行的交易纪律。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tool center with filter/search -->
+  <section class="block" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tool Center</span>
+        <h2>tradinghero网页版工具中心：按需挑选你的分析利器</h2>
+        <p>下方工具均可在浏览器内直接调用，无需安装插件。支持按分类筛选与关键词搜索，找到适合当前交易场景的模块，点击爱心可以查看其他用户的使用热度。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true" style="color:#8ba0ac">🔍</span>
+          <input type="search" id="toolSearch" placeholder="搜索工具，例如：回测、提醒、仓位、复盘" aria-label="搜索交易工具">
+        </div>
+        <div class="chips" id="toolChips" role="group" aria-label="工具分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="行情" type="button">行情</button>
+          <button class="chip" data-cat="策略" type="button">策略</button>
+          <button class="chip" data-cat="风控" type="button">风控</button>
+          <button class="chip" data-cat="复盘" type="button">复盘</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">共 9 个工具，当前显示全部。</p>
+
+      <div class="feature-list" id="toolList">
+        <article class="fcard" data-cat="行情">
+          <span class="tagline">行情</span>
+          <h3>多周期行情面板</h3>
+          <p>在同一屏对比日线、周线与分钟线，支持分屏联动与均线叠加，适合判断趋势级别是否一致。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="128"><span aria-hidden="true">♥</span> <span class="n">128</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="行情">
+          <span class="tagline">行情</span>
+          <h3>板块资金流向图</h3>
+          <p>以热力图呈现行业与主题板块的相对强弱，快速识别当日资金聚集方向，辅助自选分组调整。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="96"><span aria-hidden="true">♥</span> <span class="n">96</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="策略">
+          <span class="tagline">策略</span>
+          <h3>可视化策略编辑器</h3>
+          <p>拖拽条件积木构建交易规则，实时校验逻辑冲突，支持保存为模板反复调用。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="342"><span aria-hidden="true">♥</span> <span class="n">342</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="策略">
+          <span class="tagline">策略</span>
+          <h3>参数批量回测</h3>
+          <p>一次提交多组参数，输出收益、胜率与回撤对比表，帮助判断策略是否过度拟合历史区间。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="278"><span aria-hidden="true">♥</span> <span class="n">278</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="策略">
+          <span class="tagline">策略</span>
+          <h3>条件触发提醒</h3>
+          <p>组合价格、涨跌幅与指标条件，仅在信号真正满足时提醒，减少盘中被无效波动打扰。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="184"><span aria-hidden="true">♥</span> <span class="n">184</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="风控">
+          <span class="tagline">风控</span>
+          <h3>仓位与止损规划器</h3>
+          <p>输入账户规模与可承受回撤，自动给出单笔风险敞口与止损距离建议，避免重仓赌方向。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="221"><span aria-hidden="true">♥</span> <span class="n">221</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="风控">
+          <span class="tagline">风控</span>
+          <h3>持仓集中度监控</h3>
+          <p>按行业、主题与因子维度统计持仓分布，提示过度集中风险，适合管理多只标的的组合。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="143"><span aria-hidden="true">♥</span> <span class="n">143</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="复盘">
+          <span class="tagline">复盘</span>
+          <h3>交易日志与情绪标签</h3>
+          <p>每笔交易自动归档，可补充截图与情绪标注，长期积累后能识别反复出现的执行偏差。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="265"><span aria-hidden="true">♥</span> <span class="n">265</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="fcard" data-cat="复盘">
+          <span class="tagline">复盘</span>
+          <h3>收盘复盘报告</h3>
+          <p>汇总当日盈亏、执行偏差与策略表现，生成可导出的图文报告，团队讨论更高效。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="197"><span aria-hidden="true">♥</span> <span class="n">197</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight / about -->
+  <section class="block alt" id="insight">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Strategy Insight</span>
+          <h2>策略洞察：tradinghero网页版如何帮助交易者形成纪律</h2>
+          <p>多数交易者的亏损并非来自判断失误，而是来自判断与执行之间的落差。tradinghero网页版把这种落差变成可见的数据：策略回测给出理论区间，模拟交易记录给出实际执行，复盘报告则把两者的差异逐条列出。久而久之，用户能清楚知道自己的问题究竟出现在信号质量、仓位管理还是情绪干预上。</p>
+          <p>在线交易策略分析的价值，在于让每一次下单都有可验证的前提。平台内置了常见错误提醒，例如在回撤期继续放大仓位、在样本外区间沿用过度优化的参数、或在未设置止损的条件下建仓，这些提示会在操作前弹出，帮助交易者及时刹车。</p>
+          <ul class="checklist">
+            <li>策略验证采用分段回测，区分训练区间与验证区间，降低拟合风险。</li>
+            <li>模拟交易工具与实盘委托流程保持一致，避免实操时的手感差异。</li>
+            <li>复盘报告按周、月维度聚合，帮助识别长期稳定的盈利来源。</li>
+            <li>所有提醒与记录在浏览器端加密保存，支持随时导出个人数据。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=900&q=80" alt="交易者在笔记本电脑上使用tradinghero网页版查看策略回测曲线与风险指标" width="900" height="675" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Platform Updates</span>
+        <h2>tradinghero网页版近期动态</h2>
+        <p>从策略引擎到界面细节，我们持续迭代浏览器端的交易体验。以下为近期的功能更新与版本说明。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <figure><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="tradinghero网页版新版回测引擎的数据分析界面截图" width="800" height="450" loading="lazy"></figure>
+          <div class="body">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>回测引擎提速升级</h3>
+            <p>新版回测引擎优化了数据读取路径，常见策略在三年区间上的回测耗时明显缩短，并支持在结果页直接跳转到逐笔成交明细。</p>
+          </div>
+        </article>
+        <article class="news">
+          <figure><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="tradinghero网页版多市场行情面板与提醒设置演示" width="800" height="450" loading="lazy"></figure>
+          <div class="body">
+            <time datetime="2026-11-12">2026-11-12</time>
+            <h3>提醒条件支持逻辑组合</h3>
+            <p>条件提醒新增与、或逻辑组合能力，用户可为同一标的设置多组触发规则，并指定不同标的之间的联动提醒。</p>
+          </div>
+        </article>
+        <article class="news">
+          <figure><img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=800&q=80" alt="tradinghero网页版交易日志与复盘报告的移动端视图" width="800" height="450" loading="lazy"></figure>
+          <div class="body">
+            <time datetime="2026-10-29">2026-10-29</time>
+            <h3>复盘报告支持自定义模块</h3>
+            <p>用户可自行选择报告中展示的指标与图表模块，并按周、月周期自动生成汇总，订阅后通过邮件定期接收。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 tradinghero网页版 的常见问题</h2>
+        <p>以下问题来自用户反馈最多的场景，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>tradinghero网页版需要下载安装吗？</summary>
+          <p>不需要。tradinghero网页版是纯浏览器应用，使用主流桌面与移动浏览器登录即可使用，所有策略、自选分组与交易日志都保存在云端账号下，换设备登录后自动同步。</p>
+        </details>
+        <details>
+          <summary>网页版的策略回测与客户端版本有差异吗？</summary>
+          <p>核心回测逻辑保持一致，网页版在界面交互与参数对比上做了简化，更适合快速验证思路。对于需要长时间批量跑数的场景，建议在网页版中先确认参数范围，再进行深入测试。</p>
+        </details>
+        <details>
+          <summary>模拟交易工具的数据是真实的吗？</summary>
+          <p>模拟交易使用与行情视图一致的实时或延时报价，成交规则按平台公布的标准执行。所有模拟订单与盈亏仅用于策略验证与日志记录，不会产生真实资金往来。</p>
+        </details>
+        <details>
+          <summary>我的策略和交易记录安全吗？</summary>
+          <p>账号采用加密传输与本地加密存储双重保护，交易日志支持随时导出与删除。平台不会将个人策略内容用于任何形式的对外展示或分析。</p>
+        </details>
+        <details>
+          <summary>可以在手机上使用 tradinghero网页版 吗？</summary>
+          <p>可以。tradinghero网页版采用响应式布局，手机浏览器可完成行情查看、提醒设置与交易日志记录等操作，页面会自动适配屏幕宽度。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">Get Started</span>
+          <h2>现在就用 tradinghero网页版 验证你的下一个策略</h2>
+          <p>注册账号即可获得完整的策略编辑器与模拟交易体验，无需绑定任何实盘账户。先在小样本上跑通流程，再决定是否扩大验证范围，这是我们认为最稳妥的起步方式。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" type="button" id="openSignup">免费注册体验</button>
+            <a class="btn btn-ghost" href="#tools">先看看工具</a>
+          </div>
+        </div>
+        <div class="quote-box">
+          <label for="qSymbol">快速仓位规划</label>
+          <div class="quote-row">
+            <input type="number" id="qSymbol" value="100000" min="1000" step="1000" aria-label="账户总资金">
+            <input type="number" id="qRisk" value="1.5" min="0.1" max="10" step="0.1" aria-label="单笔风险百分比">
+          </div>
+          <button class="btn btn-primary" type="button" id="calcBtn" style="width:100%;margin-bottom:.7rem;">计算建议风险敞口</button>
+          <div class="quote-out" id="calcOut" aria-live="polite">输入账户资金与单笔风险比例，即可得到建议的止损金额与仓位上限。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>tradinghero网页版</h4>
+        <p>在线交易策略分析与模拟交易平台，帮助交易者用可验证的方式打磨策略，浏览器打开即可使用。</p>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <ul>
+          <li><a href="#features">多市场行情工作区</a></li>
+          <li><a href="#tools">可视化策略编辑器</a></li>
+          <li><a href="#tools">模拟交易工具</a></li>
+          <li><a href="#insight">收盘复盘报告</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用指引</h4>
+        <ul>
+          <li><a href="#flow">四步使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#join">免费注册体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@tradinghero.example</li>
+          <li>服务时间：工作日 9:00–18:00</li>
+          <li><button class="copy-link" type="button" id="copyLink">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 tradinghero网页版 · 在线交易策略分析平台</span>
+      <span>浏览器直接使用 · 数据加密保存 · 支持导出</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="modal">
+    <button class="close" type="button" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="signupTitle">注册 tradinghero网页版 体验账号</h3>
+    <p>填写邮箱后，我们会发送一条包含登录入口的确认邮件。整个注册过程不需要绑定任何实盘账户。</p>
+    <form id="signupForm">
+      <div class="field">
+        <label for="sEmail">邮箱地址</label>
+        <input type="email" id="sEmail" placeholder="you@example.com" required>
+      </div>
+      <div class="field">
+        <label for="sGoal">你目前最想用网页版解决什么？</label>
+        <textarea id="sGoal" placeholder="例如：想验证一套均线策略，或者需要一个能记录交易日志的工具"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%;">提交注册</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Active nav highlight */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var match = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('current', !!match);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Tool filter + search */
+  var toolList = document.getElementById('toolList');
+  var cards = Array.prototype.slice.call(toolList.querySelectorAll('.fcard'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#toolChips .chip'));
+  var searchInput = document.getElementById('toolSearch');
+  var resultNote = document.getElementById('resultNote');
+  var activeCat = 'all';
+
+  function filterTools(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okQ = (!q || text.indexOf(q) !== -1);
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultNote.textContent = '共 ' + cards.length + ' 个工具，当前显示 ' + shown + ' 个' + (activeCat !== 'all' ? '（分类：' + activeCat + '）' : '') + (q ? '（关键词：' + q + '）' : '') + '。';
+    var empty = toolList.querySelector('.empty-note');
+    if(shown === 0 && !empty){
+      var div = document.createElement('div');
+      div.className = 'empty-note';
+      div.textContent = '没有找到匹配的工具，换个关键词或切换分类试试。';
+      toolList.appendChild(div);
+    } else if(shown > 0 && empty){
+      empty.remove();
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      filterTools();
+    });
+  });
+  searchInput.addEventListener('input', filterTools);
+
+  /* Like buttons */
+  toolList.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      var next = liked ? count + 1 : count;
+      likeBtn.setAttribute('data-count', String(next));
+      n.textContent = next;
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var saved = favBtn.classList.toggle('saved');
+      favBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      favBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可在个人中心查看' : '已取消收藏');
+    }
+  });
+
+  /* Copy link */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* Position calculator */
+  var calcBtn = document.getElementById('calcBtn');
+  var calcOut = document.getElementById('calcOut');
+  calcBtn.addEventListener('click', function(){
+    var equity = parseFloat(document.getElementById('qSymbol').value);
+    var risk = parseFloat(document.getElementById('qRisk').value);
+    if(!isFinite(equity) || equity <= 0){
+      calcOut.innerHTML = '请输入大于 0 的账户总资金。';
+      return;
+    }
+    if(!isFinite(risk) || risk <= 0){
+      calcOut.innerHTML = '请输入大于 0 的单笔风险比例。';
+      return;
+    }
+    var riskAmount = equity * risk / 100;
+    var singleCap = equity * 0.25;
+    calcOut.innerHTML = '按账户资金 <b>' + equity.toLocaleString('zh-CN') + '</b> 元、单笔风险 <b>' + risk + '%</b> 计算，本次可承受的最大止损金额约 <b>' + riskAmount.toLocaleString('zh-CN', {maximumFractionDigits:2}) + '</b> 元；单只标的建议仓位不超过账户的 25%（约 <b>' + singleCap.toLocaleString('zh-CN') + '</b> 元）。请结合止损距离再换算具体股数。';
+    showToast('已生成仓位规划建议');
+  });
+
+  /* Signup modal */
+  var modal = document.getElementById('signupModal');
+  var openSignup = document.getElementById('openSignup');
+  var closeModal = document.getElementById('closeModal');
+  var signupForm = document.getElementById('signupForm');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('sEmail').focus();
+  }
+  function closeModalFn(){
+    modal.classList.remove('open');
+  }
+  openSignup.addEventListener('click', openModal);
+  closeModal.addEventListener('click', closeModalFn);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModalFn();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModalFn();
+  });
+  signupForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('sEmail').value.trim();
+    if(!email){
+      showToast('请先填写邮箱地址');
+      return;
+    }
+    closeModalFn();
+    signupForm.reset();
+    showToast('注册信息已提交，请查收确认邮件');
+  });
+
+  /* FAQ: only one open at a time */
+  var detailsList = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  detailsList.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        detailsList.forEach(function(other){
+          if(other !== d) other.open = false;
+        });
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+  </html>
